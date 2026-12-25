@@ -7,6 +7,12 @@ Kopitiam is a lightweight runtime that runs JavaScript Canvas 2D as standalone d
 - Basic Javascript Example [./examples/basic.js](./examples/basic.js)
 - Standalone App Example: https://codeberg.org/goldenratio/kopitiam-example
 
+## Installation
+
+```console
+cargo install --git https://codeberg.org/goldenratio/kopitiam.git
+```
+
 ## CLI Usage
 
 Simply point .js script to the binary,
@@ -91,3 +97,5 @@ Run the bunny benchmark with profiling:
 ```sh
 CANVAS_PROFILE=1 cargo run --release -- examples/bunny_benchmark.js
 ```
+
+To build in debug mode, simply omit `--release` from the command. Boa(JS) perfomance will drop significantly in debug mode.
